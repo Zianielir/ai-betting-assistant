@@ -1,0 +1,91 @@
+season,team_code,team_name,coach,announced_date,effective_date,interim,source,available_utc,published_utc,source_extra
+2023-24,1,Man Utd,Erik ten Hag,2022-04-21,2022-05-23,0,https://www.manutd.com/en/news/erik-ten-hag-appointed-as-man-utd-manager-official-statement,2022-04-21T10:10:00Z,2022-04-21T10:10:00Z,
+2023-24,3,Arsenal,Mikel Arteta,2019-12-20,2019-12-22,0,https://www.premierleague.com/en/news/1535710,2019-12-21T00:00:00Z,,
+2023-24,4,Newcastle,Eddie Howe,2021-11-08,2021-11-08,0,https://www.newcastleunited.com/en/news/newcastle-united-appoint-eddie-howe-as-head-coach,2021-11-08T15:00:00Z,2021-11-08T15:00:00Z,
+2023-24,6,Spurs,Ange Postecoglou,2023-06-06,2023-07-01,0,https://www.tottenhamhotspur.com/news/987964,2023-06-06T10:30:00Z,2023-06-06T10:30:00Z,
+2023-24,7,Aston Villa,Unai Emery,2022-10-24,2022-11-01,0,https://www.premierleague.com/en/news/2873762,2022-10-24T19:00:00Z,2022-10-24T19:00:00Z,https://www.avfc.co.uk/news/2024/november/01/celebrating-two-years-of-unai-emery/
+2023-24,8,Chelsea,Mauricio Pochettino,2023-05-29,2023-07-01,0,https://www.chelseafc.com/en/news/article/mauricio-pochettino-to-become-chelsea-head-coach,2023-05-29T23:00:00Z,,
+2023-24,11,Everton,Sean Dyche,2023-01-30,2023-01-30,0,https://www.premierleague.com/en/news/3039338,2023-01-30T15:45:00Z,2023-01-30T15:45:00Z,
+2023-24,14,Liverpool,Jürgen Klopp,2015-10-08,2015-10-08,0,https://www.premierleague.com/en/news/60598,2015-10-08T23:00:00Z,,https://www.liverpoolfc.com/news/media-watch/195386-klopp-agrees-three-year-liverpool-deal
+2023-24,17,Nott'm Forest,Steve Cooper,2021-09-21,2021-09-21,0,https://www.nottinghamforest.co.uk/news/2021/september/Steve-Cooper-appointed-Head-Coach/,2021-09-21T23:00:00Z,,
+2023-24,17,Nott'm Forest,Nuno Espírito Santo,2023-12-20,2023-12-20,0,https://www.nottinghamforest.co.uk/news/2023/december/20/forest-appoint-nuno-espirito-santo-as-head-coach/,2023-12-21T00:00:00Z,,
+2023-24,21,West Ham,David Moyes,2019-12-29,2019-12-29,0,https://www.premierleague.com/en/news/1554357,2019-12-29T21:00:00Z,2019-12-29T21:00:00Z,
+2023-24,31,Crystal Palace,Roy Hodgson,2023-03-21,2023-03-21,0,https://www.cpfc.co.uk/news/announcement/roy-hodgson-appointed-manager-crystal-palace/,2023-03-21T08:00:00Z,2023-03-21T08:00:00Z,
+2023-24,31,Crystal Palace,Paddy McCarthy / Ray Lewington,2024-02-19,2024-02-19,1,https://www.premierleague.com/en/news/3896606,2024-02-19T15:50:00Z,2024-02-19T15:50:00Z,
+2023-24,31,Crystal Palace,Oliver Glasner,2024-02-19,2024-02-20,0,https://www.cpfc.co.uk/news/announcement/oliver-glasner-appointed-crystal-palace-manager/,2024-02-19T17:20:00Z,2024-02-19T17:20:00Z,https://www.premierleague.com/en/news/3896606
+2023-24,36,Brighton,Roberto De Zerbi,2022-09-18,2022-09-18,0,https://www.premierleague.com/en/news/2796882,2022-09-18T18:54:00Z,2022-09-18T18:54:00Z,
+2023-24,39,Wolves,Gary O'Neil,2023-08-09,2023-08-09,0,https://www.wolves.co.uk/news/mens-first-team/20230809-gary-o-neil-appointed-new-head-coach/,2023-08-09T23:00:00Z,,
+2023-24,43,Man City,Pep Guardiola,2016-02-01,2016-07-01,0,https://www.mancity.com/news/first-team/first-team-news/2016/february/club-statement-1-february,2016-02-02T00:00:00Z,,
+2023-24,49,Sheffield Utd,Paul Heckingbottom,2021-11-25,2021-11-25,0,https://www.premierleague.com/en/news/3550470,2021-11-26T00:00:00Z,,https://www.the-independent.com/sport/football/paul-heckingbottom-slavisa-jokanovic-sheffield-united-sky-bet-championship-premier-league-b1964277.html
+2023-24,49,Sheffield Utd,Chris Wilder,2023-12-05,2023-12-05,0,https://www.premierleague.com/en/news/3808146,2023-12-05T12:50:00Z,2023-12-05T12:50:00Z,
+2023-24,54,Fulham,Marco Silva,2021-07-01,2021-07-01,0,https://www.fulhamfc.com/news/2021/july/Fulham-Appoint-Marco-Silva/,2021-07-01T23:00:00Z,,
+2023-24,90,Burnley,Vincent Kompany,2022-06-14,2022-06-14,0,https://www.burnleyfootballclub.com/media-article/kompany-appointed-manager,2022-06-14T10:59:02Z,2022-06-14T10:59:02Z,
+2023-24,91,Bournemouth,Andoni Iraola,2023-06-19,2023-06-19,0,https://www.premierleague.com/en/news/3544206,2023-06-19T14:30:00Z,2023-06-19T14:30:00Z,
+2023-24,94,Brentford,Thomas Frank,2018-10-16,2018-10-16,0,https://www.brentfordfc.com/en/news/thomas-frank-appointed-new-brentford-fc-head-coach_325678,2018-10-16T16:00:00Z,2018-10-16T16:00:00Z,
+2023-24,102,Luton,Rob Edwards,2022-11-17,2022-11-17,0,https://www.lutontown.co.uk/news/2022/november/17/rob-edwards-appointed-as-luton-town-manager,2022-11-18T00:00:00Z,,
+2024-25,1,Man Utd,Erik ten Hag,2022-04-21,2022-05-23,0,https://www.manutd.com/en/news/erik-ten-hag-appointed-as-man-utd-manager-official-statement,2022-04-21T10:10:00Z,2022-04-21T10:10:00Z,
+2024-25,1,Man Utd,Ruud van Nistelrooy,2024-10-28,2024-10-28,1,https://www.manutd.com/en/news/man-utd-official-club-statement-on-erik-ten-hag-28-oct,2024-10-28T11:50:00Z,2024-10-28T11:50:00Z,
+2024-25,1,Man Utd,Ruben Amorim,2024-11-01,2024-11-11,0,https://www.manutd.com/en/news/man-utd-appoint-ruben-amorim-as-new-head-coach,2024-11-01T12:00:00Z,2024-11-01T12:00:00Z,
+2024-25,3,Arsenal,Mikel Arteta,2019-12-20,2019-12-22,0,https://www.premierleague.com/en/news/1535710,2019-12-21T00:00:00Z,,
+2024-25,4,Newcastle,Eddie Howe,2021-11-08,2021-11-08,0,https://www.newcastleunited.com/en/news/newcastle-united-appoint-eddie-howe-as-head-coach,2021-11-08T15:00:00Z,2021-11-08T15:00:00Z,
+2024-25,6,Spurs,Ange Postecoglou,2023-06-06,2023-07-01,0,https://www.tottenhamhotspur.com/news/987964,2023-06-06T10:30:00Z,2023-06-06T10:30:00Z,
+2024-25,7,Aston Villa,Unai Emery,2022-10-24,2022-11-01,0,https://www.premierleague.com/en/news/2873762,2022-10-24T19:00:00Z,2022-10-24T19:00:00Z,https://www.avfc.co.uk/news/2024/november/01/celebrating-two-years-of-unai-emery/
+2024-25,8,Chelsea,Enzo Maresca,2024-06-03,2024-07-01,0,https://www.chelseafc.com/en/news/article/enzo-maresca-to-become-chelsea-mens-head-coach,2024-06-03T23:00:00Z,,
+2024-25,11,Everton,Sean Dyche,2023-01-30,2023-01-30,0,https://www.premierleague.com/en/news/3039338,2023-01-30T15:45:00Z,2023-01-30T15:45:00Z,
+2024-25,11,Everton,Leighton Baines / Séamus Coleman,2025-01-09,2025-01-09,1,https://www.evertonfc.com/news/2025/january/09/club-statement/,2025-01-10T00:00:00Z,,
+2024-25,11,Everton,David Moyes,2025-01-11,2025-01-11,0,https://www.premierleague.com/en/news/4220832,2025-01-11T09:01:00Z,2025-01-11T09:01:00Z,
+2024-25,13,Leicester,Steve Cooper,2024-06-20,2024-06-20,0,https://www.lcfc.com/media-article/leicester-city-appoint-steve-cooper-as-first-team-manager,2024-06-20T08:59:00Z,2024-06-20T08:59:00Z,
+2024-25,13,Leicester,Ben Dawson,2024-11-24,2024-11-24,1,https://www.lcfc.com/media-article/leicester-city-parts-company-with-steve-cooper,2024-11-24T15:50:00Z,2024-11-24T15:50:00Z,https://www.lcfc.com/media-article/leicester-city-name-ruud-van-nistelrooy-as-new-first-team-manager
+2024-25,13,Leicester,Ruud van Nistelrooy,2024-11-29,2024-12-01,0,https://www.lcfc.com/media-article/leicester-city-name-ruud-van-nistelrooy-as-new-first-team-manager,2024-11-29T19:00:00Z,2024-11-29T19:00:00Z,
+2024-25,14,Liverpool,Arne Slot,2024-05-20,2024-06-01,0,https://www.liverpoolfc.com/news/arne-slot-become-liverpool-fcs-new-head-coach,2024-05-20T23:00:00Z,,
+2024-25,17,Nott'm Forest,Nuno Espírito Santo,2023-12-20,2023-12-20,0,https://www.nottinghamforest.co.uk/news/2023/december/20/forest-appoint-nuno-espirito-santo-as-head-coach/,2023-12-21T00:00:00Z,,
+2024-25,20,Southampton,Russell Martin,2023-06-21,2023-06-21,0,https://www.southamptonfc.com/en/news/article/martin-appointed-mens-first-team-manager,2023-06-21T17:30:00Z,2023-06-21T17:30:00Z,
+2024-25,20,Southampton,Simon Rusk,2024-12-15,2024-12-15,1,https://www.southamptonfc.com/en/news/article/a-statement-from-the-board-of-southampton-fc,2024-12-15T22:15:00Z,2024-12-15T22:15:00Z,
+2024-25,20,Southampton,Ivan Jurić,2024-12-21,2024-12-23,0,https://www.southamptonfc.com/en/news/article/saints-appoint-ivan-juric-as-mens-first-team-manager,2024-12-21T17:00:00Z,2024-12-21T17:00:00Z,https://www.southamptonfc.com/en/news/article/press-conference-round-up-juric-outlines-saints-vision
+2024-25,20,Southampton,Simon Rusk,2025-04-07,2025-04-07,1,https://www.southamptonfc.com/en/news/article/a-statement-from-the-board-of-southampton-fc-apr-2025,2025-04-07T11:15:00Z,2025-04-07T11:15:00Z,
+2024-25,21,West Ham,Julen Lopetegui,2024-05-23,2024-07-01,0,https://www.premierleague.com/en/news/4024676,2024-05-23T10:00:00Z,2024-05-23T10:00:00Z,https://www.whufc.com/en/the-club/history/managers/julen-lopetegui
+2024-25,21,West Ham,Graham Potter,2025-01-09,2025-01-09,0,https://www.premierleague.com/en/news/4219619,2025-01-09T08:20:42Z,2025-01-09T08:20:42Z,
+2024-25,31,Crystal Palace,Oliver Glasner,2024-02-19,2024-02-20,0,https://www.cpfc.co.uk/news/announcement/oliver-glasner-appointed-crystal-palace-manager/,2024-02-19T17:20:00Z,2024-02-19T17:20:00Z,https://www.premierleague.com/en/news/3896606
+2024-25,36,Brighton,Fabian Hürzeler,2024-06-15,2024-06-15,0,https://www.premierleague.com/en/news/4035442,2024-06-15T16:00:00Z,2024-06-15T16:00:00Z,https://www.brightonandhovealbion.com/media-article/Hurzeler%3A-I%27m-thrilled-to-be-Brighton%27s-new-head-coach
+2024-25,39,Wolves,Gary O'Neil,2023-08-09,2023-08-09,0,https://www.wolves.co.uk/news/mens-first-team/20230809-gary-o-neil-appointed-new-head-coach/,2023-08-09T23:00:00Z,,
+2024-25,39,Wolves,Vítor Pereira,2024-12-19,2024-12-19,0,https://www.wolves.co.uk/news/club/20241219-vitor-pereira-confirmed-as-new-head-coach/,2024-12-20T00:00:00Z,,
+2024-25,40,Ipswich,Kieran McKenna,2021-12-16,2021-12-20,0,https://www.itfc.co.uk/news/2021/december/kieran-mckenna-named-ipswich-town-manager/,2021-12-17T00:00:00Z,,https://www.itfc.co.uk/news/2021/december/kieran-mckenna-on-first-step-into-management-with-ipswich-town/
+2024-25,43,Man City,Pep Guardiola,2016-02-01,2016-07-01,0,https://www.mancity.com/news/first-team/first-team-news/2016/february/club-statement-1-february,2016-02-02T00:00:00Z,,
+2024-25,54,Fulham,Marco Silva,2021-07-01,2021-07-01,0,https://www.fulhamfc.com/news/2021/july/Fulham-Appoint-Marco-Silva/,2021-07-01T23:00:00Z,,
+2024-25,91,Bournemouth,Andoni Iraola,2023-06-19,2023-06-19,0,https://www.premierleague.com/en/news/3544206,2023-06-19T14:30:00Z,2023-06-19T14:30:00Z,
+2024-25,94,Brentford,Thomas Frank,2018-10-16,2018-10-16,0,https://www.brentfordfc.com/en/news/thomas-frank-appointed-new-brentford-fc-head-coach_325678,2018-10-16T16:00:00Z,2018-10-16T16:00:00Z,
+2025-26,1,Man Utd,Ruben Amorim,2024-11-01,2024-11-11,0,https://www.manutd.com/en/news/man-utd-appoint-ruben-amorim-as-new-head-coach,2024-11-01T12:00:00Z,2024-11-01T12:00:00Z,
+2025-26,1,Man Utd,Darren Fletcher,2026-01-05,2026-01-05,1,https://www.manutd.com/en/news/ruben-amorim-departs-role-as-head-coach-of-man-utd,2026-01-06T00:00:00Z,,https://www.premierleague.com/en/news/4531050/darren-fletcher-to-take-interim-charge-of-man-utd-after-ruben-amorim-departure
+2025-26,1,Man Utd,Michael Carrick,2026-01-13,2026-01-13,1,https://www.manutd.com/en/news/official-statement-manchester-united-appoint-michael-carrick-as-head-coach,2026-01-14T00:00:00Z,,https://www.premierleague.com/en/news/4536781/man-utd-appoint-carrick-as-interim-head-coach
+2025-26,1,Man Utd,Michael Carrick,2026-05-22,2026-01-13,0,https://www.manutd.com/en/news/michael-carrick-continues-as-man-united-head-coach-2026,2026-05-22T23:00:00Z,,https://www.manutd.com/en/man-utd-head-coach-and-staff/michael-carrick
+2025-26,2,Leeds,Daniel Farke,2023-07-04,2023-07-04,0,https://www.leedsunited.com/en/news/daniel-farke-appointed-manager-of-leeds-united,2023-07-04T23:00:00Z,,
+2025-26,3,Arsenal,Mikel Arteta,2019-12-20,2019-12-22,0,https://www.premierleague.com/en/news/1535710,2019-12-21T00:00:00Z,,
+2025-26,4,Newcastle,Eddie Howe,2021-11-08,2021-11-08,0,https://www.newcastleunited.com/en/news/newcastle-united-appoint-eddie-howe-as-head-coach,2021-11-08T15:00:00Z,2021-11-08T15:00:00Z,
+2025-26,6,Spurs,Thomas Frank,2025-06-12,2025-06-12,0,https://www.tottenhamhotspur.com/news/984505/thomas-frank-joins-as-head-coach,2025-06-12T23:00:00Z,,
+2025-26,6,Spurs,Igor Tudor,2026-02-14,2026-02-14,1,https://www.tottenhamhotspur.com/news/1008748,2026-02-15T00:00:00Z,,
+2025-26,6,Spurs,Roberto De Zerbi,2026-03-31,2026-03-31,0,https://www.tottenhamhotspur.com/news/1018014/roberto-de-zerbi-joins-as-mens-head-coach,2026-03-31T23:00:00Z,,https://www.premierleague.com/en/news/4623591/spurs-appoint-roberto-de-zerbi-as-new-head-coach
+2025-26,7,Aston Villa,Unai Emery,2022-10-24,2022-11-01,0,https://www.premierleague.com/en/news/2873762,2022-10-24T19:00:00Z,2022-10-24T19:00:00Z,https://www.avfc.co.uk/news/2024/november/01/celebrating-two-years-of-unai-emery/
+2025-26,8,Chelsea,Enzo Maresca,2024-06-03,2024-07-01,0,https://www.chelseafc.com/en/news/article/enzo-maresca-to-become-chelsea-mens-head-coach,2024-06-03T23:00:00Z,,
+2025-26,8,Chelsea,Calum McFarlane,2026-01-02,2026-01-02,1,https://www.chelseafc.com/en/news/article/enzo-maresca-delivers-chelsea-team-news-ahead-of-man-city,2026-01-03T00:00:00Z,,https://www.premierleague.com/en/news/4526113/calum-mcfarlane-delivers-chelsea-team-news-ahead-of-manchester-city
+2025-26,8,Chelsea,Liam Rosenior,2026-01-06,2026-01-08,0,https://www.chelseafc.com/en/news/article/liam-rosenior-appointed-chelsea-head-coach,2026-01-07T00:00:00Z,,https://www.chelseafc.com/en/news/article/who-will-be-taking-charge-of-chelsea-for-game-with-fulham
+2025-26,8,Chelsea,Calum McFarlane,2026-04-22,2026-04-22,1,https://www.chelseafc.com/en/news/article/club-statement-liam-rosenior,2026-04-22T23:00:00Z,,https://www.premierleague.com/en/news/4638259/club-statement-liam-rosenior
+2025-26,11,Everton,David Moyes,2025-01-11,2025-01-11,0,https://www.premierleague.com/en/news/4220832,2025-01-11T09:01:00Z,2025-01-11T09:01:00Z,
+2025-26,14,Liverpool,Arne Slot,2024-05-20,2024-06-01,0,https://www.liverpoolfc.com/news/arne-slot-become-liverpool-fcs-new-head-coach,2024-05-20T23:00:00Z,,
+2025-26,17,Nott'm Forest,Nuno Espírito Santo,2023-12-20,2023-12-20,0,https://www.nottinghamforest.co.uk/news/2023/december/20/forest-appoint-nuno-espirito-santo-as-head-coach/,2023-12-21T00:00:00Z,,
+2025-26,17,Nott'm Forest,Ange Postecoglou,2025-09-09,2025-09-09,0,https://www.nottinghamforest.co.uk/news/2025/september/09/forest-appoint-ange-postecoglou-as-head-coach/,2025-09-09T23:00:00Z,,https://www.premierleague.com/en/news/4407201/ange-postecoglou-replaces-nuno-espirito-santo-as-nottingham-forest-head-coach
+2025-26,17,Nott'm Forest,Sean Dyche,2025-10-21,2025-10-21,0,https://www.nottinghamforest.co.uk/news/2025/october/21/sean-dyche-appointed-forest-head-coach/,2025-10-21T23:00:00Z,,https://www.premierleague.com/en/news/4444513/sean-dyche-appointed-forest-head-coach
+2025-26,17,Nott'm Forest,Vítor Pereira,2026-02-15,2026-02-15,0,https://www.nottinghamforest.co.uk/news/2026/february/15/vitor-pereira-appointed-forest-head-coach,2026-02-16T00:00:00Z,,https://www.premierleague.com/en/news/4592142/vitor-pereira-appointed-forest-head-coach
+2025-26,21,West Ham,Graham Potter,2025-01-09,2025-01-09,0,https://www.premierleague.com/en/news/4219619,2025-01-09T08:20:42Z,2025-01-09T08:20:42Z,
+2025-26,21,West Ham,Nuno Espírito Santo,2025-09-27,2025-09-27,0,https://www.premierleague.com/en/news/4427096/west-ham-appoint-nuno-as-new-head-coach,2025-09-27T23:00:00Z,,
+2025-26,31,Crystal Palace,Oliver Glasner,2024-02-19,2024-02-20,0,https://www.cpfc.co.uk/news/announcement/oliver-glasner-appointed-crystal-palace-manager/,2024-02-19T17:20:00Z,2024-02-19T17:20:00Z,https://www.premierleague.com/en/news/3896606
+2025-26,36,Brighton,Fabian Hürzeler,2024-06-15,2024-06-15,0,https://www.premierleague.com/en/news/4035442,2024-06-15T16:00:00Z,2024-06-15T16:00:00Z,https://www.brightonandhovealbion.com/media-article/Hurzeler%3A-I%27m-thrilled-to-be-Brighton%27s-new-head-coach
+2025-26,39,Wolves,Vítor Pereira,2024-12-19,2024-12-19,0,https://www.wolves.co.uk/news/club/20241219-vitor-pereira-confirmed-as-new-head-coach/,2024-12-20T00:00:00Z,,
+2025-26,39,Wolves,James Collins / Richard Walker,2025-11-02,2025-11-02,1,https://www.wolves.co.uk/news/mens-first-team/20251102-wolves-part-company-with-vitor-pereira,2025-11-03T00:00:00Z,,https://www.wolves.co.uk/news/mens-first-team/20251107-collins-we-don-t-want-to-waste-a-game/
+2025-26,39,Wolves,Rob Edwards,2025-11-12,2025-11-12,0,https://www.wolves.co.uk/news/mens-first-team/20251112-edwards-becomes-new-wolves-head-coach/,2025-11-13T00:00:00Z,,
+2025-26,43,Man City,Pep Guardiola,2016-02-01,2016-07-01,0,https://www.mancity.com/news/first-team/first-team-news/2016/february/club-statement-1-february,2016-02-02T00:00:00Z,,
+2025-26,54,Fulham,Marco Silva,2021-07-01,2021-07-01,0,https://www.fulhamfc.com/news/2021/july/Fulham-Appoint-Marco-Silva/,2021-07-01T23:00:00Z,,
+2025-26,56,Sunderland,Régis Le Bris,2024-06-24,2024-07-01,0,https://www.safc.com/news/2024/june/24/r-gis-le-bris-appointed-head-coach/,2024-06-24T23:00:00Z,,
+2025-26,90,Burnley,Scott Parker,2024-07-05,2024-07-05,0,https://www.burnleyfootballclub.com/media-article/scott-parker-named-as-new-burnley-boss,2024-07-05T20:30:39Z,2024-07-05T20:30:39Z,
+2025-26,90,Burnley,Mike Jackson,2026-04-30,2026-04-30,1,https://www.burnleyfootballclub.com/media-article/club-statement-scott-parker,2026-04-30T09:00:00Z,2026-04-30T09:00:00Z,
+2025-26,91,Bournemouth,Andoni Iraola,2023-06-19,2023-06-19,0,https://www.premierleague.com/en/news/3544206,2023-06-19T14:30:00Z,2023-06-19T14:30:00Z,
+2025-26,94,Brentford,Keith Andrews,2025-06-27,2025-06-27,0,https://www.brentfordfc.com/en/news/first-team-keith-andrews-appointed-brentford-head-coach,2025-06-27T23:00:00Z,,
