@@ -17,5 +17,5 @@
 
 ## Команда
 
-- Роман Бедов ([@fruitfulclown](https://github.com/fruitfulclown)) 
-- Матвей Решетнев ([@Zianielir](https://github.com/Zianielir)) 
+- Роман Бедов ([@fruitfulclown](https://github.com/fruitfulclown)) [вклад в чекпойнт 4 - 50%]
+- Матвей Решетнев ([@Zianielir](https://github.com/Zianielir)) [вклад в чекпойнт 4 - 50%]
